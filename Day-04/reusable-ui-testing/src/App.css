@@ -1,0 +1,12 @@
+.app {
+  font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+  padding: 24px;
+  max-width: 900px;
+  margin: 0 auto;
+  color: #111827;
+}
+
+.app h1 {
+  text-align: center;
+  margin-bottom: 24px;
+}
